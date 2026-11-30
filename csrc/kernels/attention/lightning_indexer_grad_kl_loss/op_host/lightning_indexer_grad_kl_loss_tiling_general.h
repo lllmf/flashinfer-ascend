@@ -21,7 +21,7 @@
 #include "../op_kernel/sparse_lightning_indexer_grad_kl_loss_template_tiling_key.h"
 #include "../op_kernel/sparse_lightning_indexer_grad_kl_loss_tiling.h"
 
-#include "log/log.h"
+#include "fi_host_checks.h"
 
 // tiling_base 需要
 #include <sstream>

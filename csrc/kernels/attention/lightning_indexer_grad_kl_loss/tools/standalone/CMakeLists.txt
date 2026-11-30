@@ -22,8 +22,8 @@ file(GLOB api_sources "${ASCEND_AUTOGEN_PATH}/aclnn_*.cpp")
 file(GLOB proto_sources "${ASCEND_AUTOGEN_PATH}/op_proto.cc" "${ASCEND_AUTOGEN_PATH}/group_proto/*.cc")
 npu_op_library(li_api ACLNN ${api_sources})
 npu_op_library(li_tiling TILING
-  "${OP_ROOT}/op_host/lightning_indexer_grad_kl_loss_tiling.cc"
-  "${OP_ROOT}/op_host/lightning_indexer_grad_kl_loss_tiling_general.cc"
+  "${OP_ROOT}/op_host/lightning_indexer_grad_kl_loss_tiling.cpp"
+  "${OP_ROOT}/op_host/lightning_indexer_grad_kl_loss_tiling_general.cpp"
   "${OP_ROOT}/op_host/lightning_indexer_grad_kl_loss_proto.cpp")
 npu_op_library(li_graph GRAPH ${proto_sources} "${OP_ROOT}/op_host/lightning_indexer_grad_kl_loss_proto.cpp")
 foreach(target li_api li_tiling li_graph)

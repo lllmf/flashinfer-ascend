@@ -15,7 +15,7 @@
 
 #include <graph/utils/type_utils.h>
 #include <register/op_impl_registry.h>
-#include "log/log.h"
+#include "fi_host_checks.h"
 
 using namespace ge;
 
